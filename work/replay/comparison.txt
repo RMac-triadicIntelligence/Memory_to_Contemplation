@@ -1,0 +1,24 @@
+SHA-256 of packaged results.json 330a27ee560c2fcd3a7a686d25c60049768595f4edcad23f1b394ad08232301b
+SHA-256 of replayed results.json 26f7998110a3e8bed32b7644d6166955ff47d763d1bc555a1ee9aa78422896f0
+verify_output.txt byte-identical: True
+run_stdout.txt byte-identical: True
+analysis_output.txt byte-identical: True
+Task breakdown: {'census': 9, 'held': 108, 'wait': 218, 'head': 77}
+Identical push thresholds: 403 / 403
+census coordinate values compared: 8640 changed: 1028 max abs diff: 9.992007221626409e-16
+census drift values compared: 1080 changed: 164 max abs diff: 9.992007221626409e-16
+pre-push coordinate values compared: 2360 changed: 170 max abs diff: 2.220446049250313e-16
+Census, unrounded HIGH represented by the median HIGH endpoint, drift across all starts
+A 0.0 LOW 3 HIGH 117 HIGH m 0.873275011 max drift 0.000181291
+A 0.25 LOW 2 HIGH 118 HIGH m 0.874322997 max drift 0.000104795
+A 0.5 LOW 2 HIGH 118 HIGH m 0.874965631 max drift 0.000111633
+A 0.75 LOW 2 HIGH 118 HIGH m 0.875312064 max drift 0.000120669
+A 1.0 LOW 1 HIGH 119 HIGH m 0.875472930 max drift 0.000133932
+B 0.25 LOW 4 HIGH 116 HIGH m 0.872638389 max drift 0.00019991
+B 0.5 LOW 4 HIGH 116 HIGH m 0.871949750 max drift 0.000141217
+B 0.75 LOW 4 HIGH 116 HIGH m 0.871202122 max drift 0.000111154
+B 1.0 LOW 4 HIGH 116 HIGH m 0.870387170 max drift 0.000111574
+P4A nonzero decimal-grid differences vs baseline at same wait:
+lambda 1.0 time 1.0 push 0.25 baseline 0.26 difference -0.01
+lambda 1.0 time 2.0 push 0.24 baseline 0.25 difference -0.01
+Full-strength B, held memory 0 to 1, D=0: [(0.0, 0.24), (0.2, 0.26), (0.4, 0.27), (0.6, 0.29), (0.8, 0.31), (1.0, 0.33)]

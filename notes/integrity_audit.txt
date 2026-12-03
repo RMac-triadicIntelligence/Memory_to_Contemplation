@@ -1,0 +1,19 @@
+Packet GrokBot_HistorySeat_MemoryLandscape_2026-12-03.zip | 23 regular files match expanded copies | SHA256 787081dff795b7dd54b1699e83de5cbf91cf1ae13ab4606f11da891a362a3ac3
+Packet Memory_Landscape_Replay_2026-12-03.zip | 24 regular files match expanded copies | SHA256 d7895f95cc9afd36ff68606e8187b658bc3f8a5183f20b4a7c849ccb6ca2d66b
+Packet Actual_Fall_Memory_Recovery_v1.zip | 13 regular files match expanded copies | SHA256 fe3532aaabe85e8e3ebcdd01d4197455a309a83f651839e91788b79ae9b2d37f
+Packet GrokBot_HistorySeat_MemoryLandscape_Run2_2026-12-03.zip | 46 regular files match expanded copies | SHA256 820d71f2e70aa8489ddc95b240e011caea3f2cc1fad7d113b2927b3520833d13
+Packet GrokBot_HistorySeat_ChatGPTActualFall_Review_2026-12-03.zip | 25 regular files match expanded copies | SHA256 77dd97ae0849993bb7ace6b45aeb8ca1ecc80185a0a929e98d69cb32128aa318
+Packet Six_Organism_Act_or_Wait_v1.zip | 15 regular files match expanded copies | SHA256 6926e61a94fb5db4d38f6632e9cf53434d0335989c409085c14a1a4b9f373cda
+Original manifest work/actual_fall/SHA256SUMS: 12 matching hashes
+Original manifest work/grok_actual_review/00_original_upload/extracted_actual_fall/SHA256SUMS: 12 matching hashes
+Original manifest work/grok_actual_review/SHA256SUMS: 23 matching hashes
+Original manifest work/history/GrokBot_HistorySeat_MemoryLandscape_2026-12-03/SHA256SUMS: 22 matching hashes
+Original manifest work/run2/GrokBot_HistorySeat_MemoryLandscape_Run2_2026-12-03/SHA256SUMS: 45 matching hashes
+Original manifest work/six_room/SHA256SUMS: 14 matching hashes
+Both historical analysis text comparisons match byte for byte.
+Actual-fall environments {'python': '3.12.16', 'numpy': '2.3.5', 'scipy': '1.17.0'} {'python': '3.13.5', 'numpy': '2.5.5', 'scipy': '1.18.1'}
+All actual-fall result fields outside versions equal. CSV byte-identical. Only stdout difference is GrokBot's added exit 0.
+Six-room independent learning replay exact for all arrays: arms, seeds, checkpoints, test_actions, train_cases, train_actions, train_outcomes, sync_cases, sync_actions, sync_outcomes
+Three-arm live decision records: 55296
+Held-out choices (repeated evaluations of 96 cases): 373248
+Six-room physics input, summaries and per-seed CSV exact between original and learning replay.

@@ -1,0 +1,13 @@
+original sha256: 8f1dee187c242ece81f6a05e47ea997a1e6cdea5b14cdc8c2861e746617bed9e
+RHS max |diff| free         over 2000 states: 0.000e+00
+RHS max |diff| free_B       over 2000 states: 0.000e+00
+RHS max |diff| clamp0.5     over 2000 states: 0.000e+00
+RHS max |diff| clamp0.5_B   over 2000 states: 0.000e+00
+RHS max |diff| D2           over 2000 states: 0.000e+00
+D1 lam=0 variant two-trace: [0.33, 0.31, 0.29, 0.27, 0.26, 0.24]  expected [0.33, 0.31, 0.29, 0.27, 0.26, 0.24]  MATCH
+d3check arm A lam=0: [0.28, 0.26, 0.25, 0.24, 0.24, 0.24, 0.24] expected [0.28, 0.26, 0.25, 0.24, 0.24, 0.24, 0.24] MATCH
+LAMBDA0 REPRODUCES FROZEN ENGINE: HOLDS
+
+real	0m25.512s
+user	0m26.758s
+sys	0m0.096s

@@ -1,0 +1,14 @@
+HIGH: [0.9884 0.9884 0.9884 0.5278 0.2263 0.8733 0.8733 0.3171] m= 0.8733
+single facet x1->0.001 falls: False
+2 facets ->0.001 falls: False
+3 facets ->0.001 falls: False
+min all-facet multiplicative kick kappa = 0.83  post-kick facets: [0.168 0.168 0.168 0.09 ]
+ kappa=0.83: m<0.05 at t=13.0  Mf=0.055 Ms=0.261 D=0.982 c=0.057
+ kappa=0.83: m<0.02 at t=23.0  Mf=0.022 Ms=0.098 D=0.993 c=0.025
+ kappa=0.83: m<0.01 at t=30.7  Mf=0.011 Ms=0.047 D=0.996 c=0.013
+ kappa=0.93: m<0.05 at t=1.1  Mf=0.326 Ms=0.831 D=0.697 c=0.072
+ kappa=0.93: m<0.02 at t=9.2  Mf=0.022 Ms=0.337 D=0.992 c=0.024
+ kappa=0.93: m<0.01 at t=16.9  Mf=0.011 Ms=0.138 D=0.996 c=0.013
+ kappa=0.99: m<0.05 at t=0.0  Mf=0.873 Ms=0.873 D=0.317 c=0.226
+ kappa=0.99: m<0.02 at t=0.0  Mf=0.873 Ms=0.873 D=0.317 c=0.226
+ kappa=0.99: m<0.01 at t=0.0  Mf=0.873 Ms=0.873 D=0.317 c=0.226

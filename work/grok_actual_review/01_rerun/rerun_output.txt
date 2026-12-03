@@ -1,0 +1,17 @@
+Eligibility by model {'A': True, 'B': True, 'zero': True}
+Wait [0, 1, 2, 4, 8, 20, 40]
+A kept [13, 14, 14, 16, 19, 23, 24] (hundredths)
+A reset [26, 24, 23, 23, 23, 24, 24] (hundredths)
+B kept [31, 30, 29, 28, 26, 25, 24] (hundredths)
+B reset [23, 23, 23, 23, 24, 24, 24] (hundredths)
+zero kept [26, 24, 24, 24, 24, 24, 24] (hundredths)
+zero reset [26, 24, 24, 24, 24, 24, 24] (hundredths)
+F1 HOLDS
+F2 HOLDS
+F3 HOLDS
+F4 HOLDS
+F5 HOLDS
+Successful integrations 492
+Adjacent boundaries confirmed 42 / 42
+Winners still HIGH at 160 42 / 42
+exit 0

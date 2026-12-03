@@ -1,0 +1,7 @@
+original versions: {'python': '3.12.16', 'numpy': '2.3.5', 'scipy': '1.17.0'}
+rerun versions:    {'python': '3.13.5', 'numpy': '2.5.5', 'scipy': '1.18.1'}
+verdicts original: {'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': True}
+verdicts rerun:    {'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': True}
+max absolute float difference over every number in results.json (excluding versions block): 0
+thresholds.csv: byte-identical (checked with cmp)
+recovery.png: 79701 of 1098240 pixels (7.26%) differ; plotted data identical; matplotlib 3.10.8 vs 3.11.2 (rendering)
